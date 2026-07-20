@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rashid Dental AI Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<div class="chat-container">
+
+
+    <div class="chat-header">
+        🦷 Rashid Dental AI Assistant
+    </div>
+
+
+    <div id="chat-box" class="chat-box">
+
+        <div class="bot-message">
+            Hello! 👋 Welcome to Rashid Dental Clinic.
+            <br><br>
+            I am your AI Assistant.
+            <br><br>
+            How can I help you today?
+        </div>
+
+    </div>
+
+
+
+    <!-- Suggested Questions -->
+
+    <div class="suggestions">
+
+        <button onclick="sendSuggestion('I want to book an appointment')">
+            Book Appointment
+        </button>
+
+
+        <button onclick="sendSuggestion('What dental services do you provide?')">
+            Dental Services
+        </button>
+
+
+        <button onclick="sendSuggestion('What are your clinic timings?')">
+            Clinic Timings
+        </button>
+
+
+        <button onclick="sendSuggestion('Where is your clinic located?')">
+            Clinic Location
+        </button>
+
+
+        <button onclick="sendSuggestion('How can I contact the clinic?')">
+            Contact Clinic
+        </button>
+
+    </div>
+
+
+
+    <div class="input-area">
+
+        <input
+            type="text"
+            id="user-input"
+            placeholder="Type your message..."
+        >
+
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+
+    </div>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
